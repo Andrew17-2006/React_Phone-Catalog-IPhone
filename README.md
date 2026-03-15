@@ -1,9 +1,36 @@
-# React TypeScript Starter Pack
+[DEMO LINK](https://andrew17-2006.github.io/React_Phone-Catalog-IPhone/)
 
-To use this template click `Use this template`
+# Phone Catalog — iPhone Store
 
-### Available Scripts
+A responsive e-commerce catalog for iPhones built with React and TypeScript.
 
-`Deploy` - available to deploy your application to gh-pages, to deploy the project, change the second line of code in package.json, specifically the homepage value, from "." to the repository name
+## Features
 
-`SCSS Preprocessor` - available to write your styles with modern style language
+- Browse iPhone models with filtering and sorting
+- Product detail page
+- Add to cart and favourites
+- Light / Dark theme switcher
+- Banner slider (Swiper)
+- Responsive design (mobile, tablet, desktop)
+
+## Technologies
+
+- React 18
+- TypeScript
+- React Router v6
+- SCSS
+- Swiper
+- Vite
+
+## Run locally
+```bash
+npm install
+npm start
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## Deploy
+```bash
+npm run deploy
+```
